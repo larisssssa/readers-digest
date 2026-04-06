@@ -11,8 +11,9 @@ Table Book {
     id int pk
     title varchar
     author varchar
-    ISBN int
-    cover_image_url varchar
+    isbn_number int
+    cover_image varchar
+    user_id int
 }
 
 Table BookCategory {
