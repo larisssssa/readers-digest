@@ -1,0 +1,35 @@
+[
+  {
+    "model": "digestapi.book",
+    "pk": 1,
+    "fields": {
+      "title": "Website Owner's Manual",
+      "author": "Paul A. Boag",
+      "isbn": "1933988452",
+      "cover_image": "https://s3.amazonaws.com/AKIAJC5RLADLUMVRPFDQ.book-thumb-images/boag.jpg",
+      "user_id": 1
+    }
+  },
+  {
+    "model": "digestapi.book",
+    "pk": 2,
+    "fields": {
+      "title": "Hello! Python",
+      "author": "Anthony Briggs",
+      "isbn": "1935182080",
+      "cover_image": "https://s3.amazonaws.com/AKIAJC5RLADLUMVRPFDQ.book-thumb-images/briggs.jpg",
+      "user_id": 2
+    }
+  },
+  {
+    "model": "digestapi.book",
+    "pk": 3,
+    "fields": {
+      "title": "Code Generation in Action",
+      "author": "Jack Herrington",
+      "isbn": "1930110979",
+      "cover_image": "https://s3.amazonaws.com/AKIAJC5RLADLUMVRPFDQ.book-thumb-images/herrington.jpg",
+      "user_id": 3
+    }
+  }
+]
