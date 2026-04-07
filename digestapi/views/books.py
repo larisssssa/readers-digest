@@ -19,7 +19,7 @@ class BookSerializer(serializers.ModelSerializer):
             "id",
             "title",
             "author",
-            "isbn_number",
+            "isbn",
             "cover_image",
             "is_owner",
             "categories",
@@ -46,7 +46,7 @@ class BookViewSet(viewsets.ViewSet):
         # Get the data from the client's JSON payload
         title = request.data.get("title")
         author = request.data.get("author")
-        isbn_number = request.data.get("isbn_number")
+        isbn = request.data.get("isbn")
         cover_image = request.data.get("cover_image")
 
         # Create a book database row first, so you have a
@@ -56,7 +56,7 @@ class BookViewSet(viewsets.ViewSet):
             title=title,
             author=author,
             cover_image=cover_image,
-            isbn_number=isbn_number,
+            isbn=isbn,
         )
 
         # Establish the many-to-many relationships
@@ -78,7 +78,7 @@ class BookViewSet(viewsets.ViewSet):
             if serializer.is_valid():
                 book.title = serializer.validated_data["title"]
                 book.author = serializer.validated_data["author"]
-                book.isbn_number = serializer.validated_data["isbn_number"]
+                book.isbn = serializer.validated_data["isbn"]
                 book.cover_image = serializer.validated_data["cover_image"]
                 book.save()
 
