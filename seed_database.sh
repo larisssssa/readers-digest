@@ -2,9 +2,9 @@
 
 rm db.sqlite3
 rm -rf ./digestapi/migrations
-python3 manage.py migrate
-python3 manage.py makemigrations digestapi
-python3 manage.py migrate digestapi
-python3 manage.py loaddata users
-python3 manage.py loaddata tokens
-
+pipenv run python manage.py migrate
+pipenv run python manage.py makemigrations digestapi
+pipenv run python manage.py migrate digestapi
+pipenv run python manage.py loaddata users
+pipenv run python manage.py loaddata tokens
+pipenv run python manage.py loaddata books
