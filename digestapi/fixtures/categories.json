@@ -1,0 +1,23 @@
+[
+  {
+    "model": "digestapi.category",
+    "pk": 1,
+    "fields": {
+      "name": "Computer"
+    }
+  },
+  {
+    "model": "digestapi.category",
+    "pk": 2,
+    "fields": {
+      "name": "Code"
+    }
+  },
+  {
+    "model": "digestapi.category",
+    "pk": 3,
+    "fields": {
+      "name": "Tech"
+    }
+  }
+]
